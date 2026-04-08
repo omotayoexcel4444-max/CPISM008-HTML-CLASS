@@ -1,0 +1,28 @@
+
+    .heading_one {
+        background-color: brown;
+        color: pink;
+    }
+    .heading_two {
+        color: green;
+        background-color: yellow;
+    }
+    #para {
+        color: black;
+        background-color: blueviolet;
+    }
+    .card_one {
+        background-color: red;
+        color: black;
+    }
+    .card_two {
+        background-color: orangered;
+        color: black;
+    }
+    .card_three {
+        background-color: orange;
+        color: black;
+    }
+    .container {
+        background-color: green;
+    }

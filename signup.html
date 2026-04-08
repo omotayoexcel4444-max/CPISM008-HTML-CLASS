@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="icon" href="/Images/Excel logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="/">Home</a>
+    <a href="/about.html">about</a>
+    <a href="/contact.html">contact</a>
+    <a href="/product.html">product</a>
+    <a href="/signup.html">signup</a>
+
+    <div class="signup_container">
+        <p>
+            <span style="color: turquoise;">
+                <small>
+                    SIGN-UP
+                </small>
+            </span>
+            /
+            <span>
+                <small>
+                    SIGN-IN
+                </small>
+            </span>
+        </p>
+
+        <h2>Get Started Now</h2>
+        <p><small>Enter your credentials to create your account.</small></p>
+    </div>
+
+    <!--HTML FORM ELEMENT-->
+    <!--HTML FORM ELEMENT is used to create a form that enables users to input 
+    there details and also submit and send that data to the database. it has form open and closed tag <form></form>
+    -->
+    <div class="form_container">
+        <form>
+            <label>Name</label><br>
+            <input type="text" placeholder="Name" value="" id="Username" name="Username" required><br><br>
+            <label>Email Address</label><br>
+            <input type="email" placeholder="xyz@xyz.com" id="email required"><br><br>
+            <label>Password</label><br>
+            <input type="password" placeholder="password" id="password" required><br><br>
+
+            <label> INSTAGRAM ID</label><br>
+            <input type="text" placeholder="@" id="instaID" required><br><br>
+            <label>Date of Birth</label><br>
+            <input type="text" placeholder="DD/MM/YYYY" name="" id="dateofbirth" required><br><br>
+            <label>Phone Num</label><br>
+            <select>
+                <option value="+234">+234</option>
+                <option value="+233">+233</option>
+                <option value="+244">+244</option>
+                <option value="+224">+244</option>
+            </select>
+            <input type="number" placeholder="+234567890" id="phonenumber" required><br><br>
+            <label>Select your Country</label>
+            <select>
+                <option value=""disabled selected>Select country</option>
+                <option value="Nigeria">Nigeria</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="United State">United State</option>
+                <option value="Canada">Canada</option>
+                <option value="France">France</option>
+                <option value="Pakistan">Pakistan</option>
+                <option value="Georgia">Georgia</option>
+                <option value="Niger">Niger</option>
+                <option value="South Africa">South Africa</option>
+                <option value="Mali">Mali</option>
+                <option value="seychelles">Seychelles</option>
+                <option value="Germany">Germany</option>
+                <option value="Spain">Spain</option>
+
+            </select><br><br>
+             <label for="gender">
+                select your gender:
+                <input type="radio" id="gender" name="gender" value="Male">Male
+                <input type="radio" id="gender" name="gender" value="Female">Female
+                <input type="radio" id="gender" name="gender" value="Others">Others
+            </label><br><br>
+            <label>
+                <input type="checkbox" required>
+                I agree to terms and condition
+            </label><br><br>
+
+            <input type="submit" value="SIGN UP">
+            <button type="submit">
+                SIGN UP 
+            </button>
+        </form>
+    </div>
+</body>
+</html>
